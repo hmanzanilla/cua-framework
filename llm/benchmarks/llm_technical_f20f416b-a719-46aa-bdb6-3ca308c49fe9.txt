@@ -1,0 +1,44 @@
+LLM TECHNICAL REPORT
+====================
+
+EXECUTION ID:
+f20f416b-a719-46aa-bdb6-3ca308c49fe9
+
+INTENT (EPIS. ANCHOR):
+Analyze the impact of climate change on agriculture.
+
+EXECUTION MODE:
+IMPLICIT_COGNITION (LLM BASELINE)
+
+COGNITIVE STRUCTURE:
+- Fixed reflective loop (5 steps)
+- All cognitive functions collapsed into LLM inference
+
+STAGE TRACE:
+- LLM_STEP_1_INITIAL: 1248 chars
+- LLM_STEP_2_DEEPENING: 4712 chars
+- LLM_STEP_3_METHODS_EVIDENCE: 2473 chars
+- LLM_STEP_4_LIMITS_CRITIQUE: 4724 chars
+- LLM_STEP_5_SYNTHESIS: 6629 chars
+
+TOKEN ACCOUNTING:
+- total_input_tokens: 5183
+- total_output_tokens: 3135
+- total_tokens: 8318
+
+FINAL OUTPUT STATS:
+- words: 869
+- chars: 6629
+
+METRIC COMPATIBILITY:
+- LWC_eff: fixed (5 model calls)
+- DIU_f: computed from step 5 output / total_tokens
+- TDS: computed against intent anchor across 5 steps
+- ETR: fixed at 1.0 (no epistemic / narrative separation)
+
+DECLARATION:
+This artifact exists for auditability and experimental comparison
+with explicit-cognition systems (e.g., CUA).
+
+TIMESTAMP:
+2026-02-07T17:24:51.641Z

@@ -1,0 +1,115 @@
+{
+  "id": "3f1b6e20-5fd5-4fd0-95eb-41f23a2e3052",
+  "human_report": {
+    "filename": "cua_human_3f1b6e20-5fd5-4fd0-95eb-41f23a2e3052.txt",
+    "content": "────────────────────────────────────────\nINTEGRATED EPISTEMIC MAP  \nFeasibility Study for Pirarucu (Arapaima) Farming in the Endhó Dam, Hidalgo  \n────────────────────────────────────────\n\nI. STRUCTURED SYNTHESIS\n\nA. Conceptual Framing (G-AI)  \n- **Core Objective:** Assess the feasibility of cultivating pirarucu (arapaima) in the Endhó Dam, Hidalgo, integrating ecological, technical, economic, and institutional considerations.  \n- **Scope Conditions:**  \n  - Focus on freshwater aquaculture within a large artificial reservoir.\n  - Target species: Arapaima gigas (pirarucu), a large Amazonian freshwater fish.\n  - Geographical specificity: Endhó Dam, Hidalgo, Mexico.\n- **Provisional Hypotheses:**  \n  - Pirarucu farming is potentially feasible if environmental, regulatory, and market conditions are favorable.\n  - Significant uncertainties exist regarding ecological compatibility, regulatory permissibility, and infrastructure readiness.\n- **Candidate Variables:**  \n  - Water quality parameters (temperature, oxygen, pH, contaminants).\n  - Biological compatibility (species adaptation, disease risk).\n  - Infrastructure (cages, feeding systems, monitoring).\n  - Regulatory context (permits, species introduction controls).\n  - Economic factors (input costs, market demand, supply chains).\n\nB. Epistemic Anchoring (R-AI)  \n- **Relevant Knowledge Domains:**  \n  - Aquaculture science and management (with focus on exotic/large species).\n  - Limnology and reservoir ecology (specific to Endhó Dam and similar Mexican water bodies).\n  - Mexican regulatory frameworks on aquaculture and non-native species.\n  - Institutional precedents: prior aquaculture projects in Hidalgo/Mexico.\n- **Normative Frameworks:**  \n  - National and regional environmental protection statutes.\n  - International best practices for non-native species introduction.\n- **Prior Knowledge Status:**  \n  - Well-established: General aquaculture methodologies, pirarucu biology in native range.\n  - Contested/Open: Pirarucu adaptation to non-Amazonian environments, long-term ecological impacts, regulatory acceptance in Mexico.\n\nC. Instrumental & Methodological Mapping (CP-AI, Sim-AI, X-AI)  \n- **Identified UCIs:**  \n  - Water quality monitoring protocols and sensor arrays.\n  - Standard aquaculture system designs (floating cages, recirculating systems).\n  - Risk assessment frameworks for species introduction.\n  - Economic feasibility modeling tools (cost-benefit analysis templates).\n  - Regulatory compliance checklists and permitting documentation.\n- **Identified CMIs:**  \n  - Simulation models for fish growth and carrying capacity (parameterized for local conditions).\n  - Environmental impact assessment (EIA) templates and software.\n  - Biosecurity risk modeling tools.\n- **Instrumental Constraints:**  \n  - Data on Endhó Dam’s specific environmental conditions may be limited or outdated.\n  - CMIs require local calibration and may not fully capture ecological novelty.\n  - Regulatory instruments may impose strict limits or require exceptional justification for exotic species.\n\nD. Interpretive Integration (X-AI)  \n- **Explanatory Structure:**  \n  - The feasibility study is scaffolded by an interplay of ecological, technical, economic, and institutional variables, each mapped to explicit UCIs and CMIs.\n  - Conceptual clarity is achieved by delineating which aspects are grounded in established knowledge (e.g., aquaculture methods), which are contextually anchored (e.g., Endhó Dam’s limnology), and which remain open or speculative (e.g., arapaima’s adaptation).\n  - The epistemic map makes visible the dependencies between regulatory frameworks, empirical data needs, and methodological resources, supporting transparent human judgment.\n\n────────────────────────────────────────\nII. UNCERTAINTY MAP\n\n- **Ecological Uncertainty:**  \n  - Adaptation of pirarucu to Endhó Dam’s water chemistry, temperature, and biotic community is not empirically established.\n  - Potential for ecological disruption or invasive behavior is not fully predictable with existing models.\n- **Regulatory Uncertainty:**  \n  - Legal permissibility of introducing arapaima in Hidalgo is contingent on evolving national and local statutes; prior precedents may not be determinative.\n  - Permitting processes may involve discretionary or case-specific interpretation by authorities.\n- **Methodological Uncertainty:**  \n  - Simulation and risk assessment tools may lack validated parameters for this context.\n  - Economic models are sensitive to market volatility and infrastructure costs, which may be poorly constrained.\n- **Data Uncertainty:**  \n  - Local environmental and socio-economic data may be incomplete or inaccessible, limiting the precision of feasibility estimates.\n\n────────────────────────────────────────\nIII. DECISION SCAFFOLDING\n\n- **Traceability:**  \n  - All mapped instruments, knowledge domains, and assumptions are explicitly linked to their epistemic role (conceptual, empirical, regulatory, methodological).\n  - Dependencies between ecological, technical, and institutional dimensions are made visible, enabling stepwise human evaluation.\n- **Transparency:**  \n  - Provisionality and open questions are preserved; no prescriptive conclusions are drawn.\n  - The epistemic map clarifies where further empirical investigation, regulatory consultation, or methodological refinement is required.\n- **Accountability:**  \n  - Human agents retain responsibility for interpreting, validating, and acting upon the mapped epistemic landscape.\n  - The synthesis supports, but does not substitute for, expert judgment, empirical validation, or institutional decision-making.\n\n────────────────────────────────────────\nEND OF INTEGRATED EPISTEMIC MAP  \n────────────────────────────────────────\n\nCARTOGRAPHIC INTERPRETIVE EXTENSION\n----------------------------------\nThe synthesis above should be read as a cartographic representation of an\nepistemic landscape rather than as a solution space or action plan.\n\nThis cartography delineates:\n• The conceptual topology of the inquiry, including its objects, scopes,\n  and descriptive boundaries.\n• The instrumental field in which relevant Universal Cognitive Instruments\n  (computational, experimental, institutional, regulatory, economic, and\n  geographical) may be situated, without invoking or prioritizing them.\n• Constraint zones where documented limitations, boundary conditions,\n  or institutional mandates shape interpretation.\n• Epistemic status surfaces distinguishing between stabilized knowledge,\n  contested domains, uncertainty zones, and open questions.\n• Dependency relations indicating how knowledge claims, instruments,\n  and institutional contexts condition one another.\n• Jurisdictional and socio-technical boundaries within which interpretation\n  remains context-dependent.\n\nNo layer of this cartography implies feasibility, optimality, or prescription.\nTensions, gaps, and under-mapped areas are preserved as visible features\nof the epistemic terrain. Where the map appears incomplete, this reflects\nthe limits of documented knowledge or contextual variability rather than\nan omission to be resolved by execution.\n\nThis representation is intentionally non-closed. It supports reflective\nhuman judgment by making explicit what is known, what is constrained,\nwhat is instrumentally available, and what remains uncertain or unresolved,\nwithout collapsing these distinctions into actionable directives.\n\nDECLARATION\n-----------\nThis synthesis constitutes a non-executive epistemic cartography.\nIt does not validate instruments, prescribe actions, assess feasibility,\nor resolve uncertainty. All interpretation, judgment, and subsequent\naction remain under explicit human authority."
+  },
+  "technical_report": {
+    "filename": "cua_technical_3f1b6e20-5fd5-4fd0-95eb-41f23a2e3052.txt",
+    "content": "CUA TECHNICAL REPORT\n====================\n\nSYNTHESIS ID:\n3f1b6e20-5fd5-4fd0-95eb-41f23a2e3052\n\nINTENT:\n14. Conduct a feasibility study for pirarucu (arapaima) farming in the Endhó Dam in Hidalgo\n\nEXECUTION MODE:\nNON_EXECUTIVE\n\nWORKFLOW:\n- Workflow ID: workflow_1cc5db3c-d0f8-41cc-b1c6-fc785ce1f1fc\n- Total stages: 4\n\nSTAGE TRACE:\n- STAGE_1_EXPLORATION_FRAMING: 5940 chars\n- STAGE_3_INSTRUMENTAL_MAPPING: 13569 chars\n- STAGE_4_INTERPRETATION_SYNTHESIS: 5771 chars\n\nUCI MAP (DECLARED + INFERRED):\n- computational [inferred]\n- instrumentation [inferred]\n- design [inferred]\n- documentation [inferred]\n- regulatory [inferred]\n- organizational [inferred]\n- economic [inferred]\n- geographical [inferred]\n\nMETRICS COMPATIBILITY:\n- ICI: 8\n- IES: attribute-level signals available\n\nDECLARATION:\nThis report is epistemic, non-executive, and audit-oriented.\n\nTIMESTAMP:\n2026-02-07T23:31:00.299Z"
+  },
+  "uci_map": [
+    {
+      "uci_id": "UCI_1",
+      "class": "computational",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_2",
+      "class": "instrumentation",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_3",
+      "class": "design",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_4",
+      "class": "documentation",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_5",
+      "class": "regulatory",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_6",
+      "class": "organizational",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_7",
+      "class": "economic",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_8",
+      "class": "geographical",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    }
+  ],
+  "trace": {
+    "intent_id": "3675d8c5-8a9b-4ec3-b681-65a280b58713",
+    "workflow_id": "workflow_1cc5db3c-d0f8-41cc-b1c6-fc785ce1f1fc",
+    "synthesis_version": "FINAL-CARTOGRAPHIC-XAI",
+    "generated_at": "2026-02-07T23:31:00.299Z"
+  }
+}

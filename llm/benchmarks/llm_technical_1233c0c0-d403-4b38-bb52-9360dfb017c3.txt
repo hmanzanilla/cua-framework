@@ -1,0 +1,44 @@
+LLM TECHNICAL REPORT
+====================
+
+EXECUTION ID:
+1233c0c0-d403-4b38-bb52-9360dfb017c3
+
+INTENT (EPIS. ANCHOR):
+18. In which parts of Mexico is it possible to grow ebony
+
+EXECUTION MODE:
+IMPLICIT_COGNITION (LLM BASELINE)
+
+COGNITIVE STRUCTURE:
+- Fixed reflective loop (5 steps)
+- All cognitive functions collapsed into LLM inference
+
+STAGE TRACE:
+- LLM_STEP_1_INITIAL: 1435 chars
+- LLM_STEP_2_DEEPENING: 3127 chars
+- LLM_STEP_3_METHODS_EVIDENCE: 2707 chars
+- LLM_STEP_4_LIMITS_CRITIQUE: 3616 chars
+- LLM_STEP_5_SYNTHESIS: 3330 chars
+
+TOKEN ACCOUNTING:
+- total_input_tokens: 4728
+- total_output_tokens: 2396
+- total_tokens: 7124
+
+FINAL OUTPUT STATS:
+- words: 469
+- chars: 3330
+
+METRIC COMPATIBILITY:
+- LWC_eff: fixed (5 model calls)
+- DIU_f: computed from step 5 output / total_tokens
+- TDS: computed against intent anchor across 5 steps
+- ETR: fixed at 1.0 (no epistemic / narrative separation)
+
+DECLARATION:
+This artifact exists for auditability and experimental comparison
+with explicit-cognition systems (e.g., CUA).
+
+TIMESTAMP:
+2026-02-07T23:40:59.598Z

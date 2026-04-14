@@ -1,0 +1,58 @@
+=====================================================
+STRUCTURED TECHNICAL SYNTHESIS (CUA — AUDITABLE)
+=====================================================
+
+CUA TECHNICAL REPORT
+====================
+
+SYNTHESIS ID:
+381420ef-282f-45f3-80d8-12e5f366d6c1
+
+INTENT:
+16. How can an interactive map of Mexico City be built where citizens can publicly submit complaints, while being privately administered
+
+EXECUTION MODE:
+NON_EXECUTIVE
+
+WORKFLOW:
+- Workflow ID: workflow_0a4f0510-acec-4206-be69-947e98af4669
+- Total stages: 4
+
+STAGE TRACE:
+- STAGE_1_EXPLORATION_FRAMING: 5378 chars
+- STAGE_3_INSTRUMENTAL_MAPPING: 13922 chars
+- STAGE_4_INTERPRETATION_SYNTHESIS: 5978 chars
+
+UCI MAP (DECLARED + INFERRED):
+- computational [inferred]
+- instrumentation [inferred]
+- design [inferred]
+- regulatory [inferred]
+- organizational [inferred]
+- geographical [inferred]
+
+METRICS COMPATIBILITY:
+- ICI: 6
+- IES: attribute-level signals available
+
+DECLARATION:
+This report is epistemic, non-executive, and audit-oriented.
+
+TIMESTAMP:
+2026-02-07T23:36:51.037Z
+
+=====================================================
+STRUCTURED HUMAN SYNTHESIS (EXPERT-READABLE)
+=====================================================
+
+1. Conceptual Framework and Precise Definitions
+
+The conceptual framework underpinning the synthesis is oriented around the construction of an interactive, geospatially-referenced digital platform specific to Mexico City, designed to enable citizens to submit complaints in a manner that is publicly visible in terms of submission but privately administered in terms of backend management. Key concepts include “interactive map,” defined as a digital cartographic interface supporting user engagement and dynamic data visualization; “citizen complaint submission,” denoting the process by which individuals communicate grievances or concerns, typically linked to specific locations; “public submission,” which refers to the visibility of complaint input actions or their mapped representations; and “private administration,” indicating that the management, triage, and resolution of complaints are handled in a non-public, institutionally governed environment. The framework presupposes a dual-layered visibility schema, balancing transparency in user interaction with confidentiality in administrative processes. Geographical specificity is anchored in the spatial boundaries and administrative divisions of Mexico City. The definitions are bounded by the scope of digital civic participation, municipal governance structures, and the technical affordances of interactive mapping technologies.
+
+2. Instrumental and Methodological Landscape
+
+The instrumental and methodological landscape is characterized by the deployment of Universal Cognitive Instruments (UCIs) spanning computational, instrumentation, design, regulatory, organizational, and geographical domains. Computational instruments include web-based mapping platforms (e.g., OpenStreetMap, Google Maps API), geospatial data infrastructures, and database management systems for complaint storage and retrieval. Methodological instruments encompass user interface and experience design paradigms for interactive cartography, authentication and privacy-preserving submission protocols, and backend administrative workflows for complaint triage and resolution. Instrumentation extends to the use of geocoding services, spatial data visualization libraries (such as Leaflet or Mapbox), and digital form submission frameworks. The regulatory landscape is mapped by municipal and national data protection statutes (e.g., Mexico’s Ley Federal de Protección de Datos Personales en Posesión de los Particulares), public participation ordinances, and institutional guidelines for digital civic engagement. Organizational instruments are exemplified by municipal complaint management offices, IT departments, and administrative bodies responsible for digital service delivery. Geographical instruments include the use of official city boundary datasets, administrative zoning layers, and spatial reference systems. The methodological landscape is further shaped by the integration of public-facing submission interfaces with private, institutionally secured administrative dashboards, with dependencies on interoperability standards, data governance protocols, and institutional IT infrastructure.
+
+3. Epistemic Status
+
+The epistemic status of the knowledge landscape reflects established domains of technical feasibility in interactive mapping and digital complaint submission, with robust precedents in both global and local contexts. There is established knowledge regarding the technical integration of geospatial interfaces with database-driven submission systems, as well as well-documented regulatory frameworks governing data privacy and public participation in Mexico. However, contested areas persist in the precise calibration of public visibility versus private administration, particularly in the implementation of privacy-preserving mechanisms that satisfy both transparency and confidentiality requirements. Uncertainty zones are present in the scalability of such platforms within the administrative and infrastructural constraints of Mexico City, the heterogeneity of user digital literacy, and the adaptability of institutional workflows to new digital instruments. Open questions remain regarding the optimal design of user interfaces that maximize accessibility and trust, the long-term sustainability of complaint management infrastructures, and the harmonization of technical, regulatory, and organizational requirements. Documented tensions include the trade-offs between open civic engagement and administrative control, as well as between technological innovation and regulatory compliance.

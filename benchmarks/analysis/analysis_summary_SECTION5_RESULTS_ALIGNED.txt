@@ -1,0 +1,60 @@
+TABLE ID: CUA_METRIC_DEFINITIONS_SECTION5_RESULTS_ALIGNED
+| Metric ID | Name | Definition | Notes |
+|---|---|---|---|
+| LWC | Length of Workflow to Convergence | # model invocations until convergence checkpoint | CUA converges at STAGE_4; LLM converges at LLM_STEP_5 |
+| TDS | Semantic Deviation Rate | avg semantic distance between anchor A and objective_i at each checkpoint (1 - cos) | A = prompt; objective_i = declared checkpoint objective |
+| EAS | Epistemic Alignment Score | semantic similarity between anchor A and the final synthesized output (cos) | Output-level alignment of final synthesis |
+| AEE | Anchored Epistemic Expansion | TDS × EAS | High when expansion is substantial and aligned |
+| ICI | Instrumental Coverage Index | |distinct UCI classes identified| | Instrument visibility only; no execution required |
+| TOK | Total Tokens | sum(total_tokens over REAL model invocations only) | Cost / commentary (not a core epistemic metric) |
+
+TABLE ID: CUA_METRICS_TABLE_SECTION5_RESULTS_ALIGNED_PER_EXEC
+| Execution ID | Mode | LWC ↓ | TDS ↓ | EAS ↑ | AEE ↑ | ICI ↑ | TOK ↓ |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 0efdf0ca-4c32-4dfd-b2d2-96af4bb65e50 | cua | 4.000 | 0.842 | 0.726 | 0.611 | 6 | 29,808 |
+| 0efdf0ca-4c32-4dfd-b2d2-96af4bb65e50 | llm | 5.000 | 0.841 | 0.760 | 0.639 | 0 | 8,184 |
+| 1233c0c0-d403-4b38-bb52-9360dfb017c3 | cua | 4.000 | 0.947 | 0.714 | 0.676 | 9 | 28,997 |
+| 1233c0c0-d403-4b38-bb52-9360dfb017c3 | llm | 5.000 | 0.958 | 0.780 | 0.748 | 0 | 7,124 |
+| 2bb13bae-3972-46ba-8bb7-b4a952abcd68 | cua | 4.000 | 0.940 | 0.540 | 0.507 | 9 | 28,975 |
+| 2bb13bae-3972-46ba-8bb7-b4a952abcd68 | llm | 5.000 | 0.885 | 0.682 | 0.604 | 0 | 7,660 |
+| 2d00124c-1293-4a4e-ab94-18fa2f04b6e8 | cua | 4.000 | 0.804 | 0.734 | 0.590 | 8 | 29,796 |
+| 2d00124c-1293-4a4e-ab94-18fa2f04b6e8 | llm | 5.000 | 0.781 | 0.720 | 0.562 | 0 | 8,678 |
+| 32693928-b820-4fdc-85b6-562128419294 | cua | 4.000 | 0.834 | 0.669 | 0.558 | 8 | 30,324 |
+| 32693928-b820-4fdc-85b6-562128419294 | llm | 5.000 | 0.812 | 0.736 | 0.597 | 0 | 7,392 |
+| 3b9e015e-74ce-4631-8439-622aa8e50653 | cua | 4.000 | 0.859 | 0.683 | 0.587 | 8 | 29,037 |
+| 3b9e015e-74ce-4631-8439-622aa8e50653 | llm | 5.000 | 0.837 | 0.737 | 0.617 | 0 | 8,663 |
+| 3d68ffd8-0cd3-478c-b0c5-694f5505ce41 | cua | 4.000 | 0.907 | 0.716 | 0.649 | 10 | 29,447 |
+| 3d68ffd8-0cd3-478c-b0c5-694f5505ce41 | llm | 5.000 | 0.876 | 0.649 | 0.569 | 0 | 11,186 |
+| 4f7c3ca1-7a9c-440d-9b68-8904a406ab00 | cua | 4.000 | 0.819 | 0.750 | 0.615 | 7 | 29,987 |
+| 4f7c3ca1-7a9c-440d-9b68-8904a406ab00 | llm | 5.000 | 0.846 | 0.827 | 0.700 | 0 | 7,494 |
+| 7ff0a222-844f-4e95-9a9d-3a75db2e3167 | cua | 4.000 | 0.892 | 0.646 | 0.577 | 8 | 30,438 |
+| 7ff0a222-844f-4e95-9a9d-3a75db2e3167 | llm | 5.000 | 0.885 | 0.697 | 0.617 | 0 | 7,495 |
+| 96366da6-9b64-48b4-9412-9e6e5ec20948 | cua | 4.000 | 0.846 | 0.517 | 0.438 | 10 | 31,624 |
+| 96366da6-9b64-48b4-9412-9e6e5ec20948 | llm | 5.000 | 0.776 | 0.608 | 0.472 | 0 | 9,020 |
+| a1e7958c-96e3-4819-80f1-4df8287b3c0b | cua | 4.000 | 0.894 | 0.760 | 0.679 | 7 | 29,455 |
+| a1e7958c-96e3-4819-80f1-4df8287b3c0b | llm | 5.000 | 0.903 | 0.813 | 0.734 | 0 | 8,143 |
+| b1fb01dc-3d4d-48d8-879f-d111875bc85e | cua | 4.000 | 0.888 | 0.641 | 0.569 | 9 | 30,191 |
+| b1fb01dc-3d4d-48d8-879f-d111875bc85e | llm | 5.000 | 0.886 | 0.685 | 0.607 | 0 | 9,073 |
+| b99ad233-bef9-42e7-95c2-47a98c8b034e | cua | 4.000 | 0.857 | 0.663 | 0.568 | 8 | 30,133 |
+| b99ad233-bef9-42e7-95c2-47a98c8b034e | llm | 5.000 | 0.851 | 0.679 | 0.578 | 0 | 7,243 |
+| c1ca5c48-2612-4063-abe9-05f5ebd68ee4 | cua | 4.000 | 0.884 | 0.626 | 0.554 | 7 | 29,611 |
+| c1ca5c48-2612-4063-abe9-05f5ebd68ee4 | llm | 5.000 | 0.839 | 0.615 | 0.516 | 0 | 8,501 |
+| c9d19973-9430-4d00-9493-357943ba01d9 | cua | 4.000 | 0.839 | 0.710 | 0.596 | 6 | 29,782 |
+| c9d19973-9430-4d00-9493-357943ba01d9 | llm | 5.000 | 0.868 | 0.758 | 0.658 | 0 | 8,299 |
+| cded5d07-38d3-4997-b9ba-e55f444382a0 | cua | 4.000 | 0.847 | 0.801 | 0.679 | 8 | 31,052 |
+| cded5d07-38d3-4997-b9ba-e55f444382a0 | llm | 5.000 | 0.838 | 0.735 | 0.616 | 0 | 8,418 |
+| cf67090f-6818-4e76-8fd1-e2abd2297f49 | cua | 4.000 | 0.938 | 0.759 | 0.712 | 8 | 30,076 |
+| cf67090f-6818-4e76-8fd1-e2abd2297f49 | llm | 5.000 | 0.926 | 0.780 | 0.723 | 0 | 7,207 |
+| da6b8473-2dcd-414c-9306-f0a0729b2f83 | cua | 4.000 | 0.963 | 0.553 | 0.533 | 10 | 29,582 |
+| da6b8473-2dcd-414c-9306-f0a0729b2f83 | llm | 5.000 | 0.903 | 0.635 | 0.573 | 0 | 7,867 |
+| dda4519f-0256-4b6c-a73b-67cece7f13a7 | cua | 4.000 | 0.947 | 0.717 | 0.679 | 8 | 29,433 |
+| dda4519f-0256-4b6c-a73b-67cece7f13a7 | llm | 5.000 | 0.885 | 0.754 | 0.668 | 0 | 8,003 |
+| f53e97f7-77f8-4b5c-ab50-b2a0d7cc5959 | cua | 4.000 | 0.898 | 0.688 | 0.618 | 9 | 30,128 |
+| f53e97f7-77f8-4b5c-ab50-b2a0d7cc5959 | llm | 5.000 | 0.863 | 0.749 | 0.647 | 0 | 8,197 |
+
+TABLE ID: CUA_METRICS_TABLE_SECTION5_RESULTS_ALIGNED_GLOBAL
+| Mode | N | LWC ↓ | TDS ↓ | EAS ↑ | AEE ↑ | ICI ↑ | TOK ↓ |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| llm | 20 | 5.000 | 0.863 | 0.720 | 0.622 | 0.000 | 8,192 |
+| cua | 20 | 4.000 | 0.882 | 0.681 | 0.600 | 8.150 | 29,894 |
+

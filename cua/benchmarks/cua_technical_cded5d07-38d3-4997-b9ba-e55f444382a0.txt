@@ -1,0 +1,60 @@
+=====================================================
+STRUCTURED TECHNICAL SYNTHESIS (CUA — AUDITABLE)
+=====================================================
+
+CUA TECHNICAL REPORT
+====================
+
+SYNTHESIS ID:
+3f1b6e20-5fd5-4fd0-95eb-41f23a2e3052
+
+INTENT:
+14. Conduct a feasibility study for pirarucu (arapaima) farming in the Endhó Dam in Hidalgo
+
+EXECUTION MODE:
+NON_EXECUTIVE
+
+WORKFLOW:
+- Workflow ID: workflow_1cc5db3c-d0f8-41cc-b1c6-fc785ce1f1fc
+- Total stages: 4
+
+STAGE TRACE:
+- STAGE_1_EXPLORATION_FRAMING: 5940 chars
+- STAGE_3_INSTRUMENTAL_MAPPING: 13569 chars
+- STAGE_4_INTERPRETATION_SYNTHESIS: 5771 chars
+
+UCI MAP (DECLARED + INFERRED):
+- computational [inferred]
+- instrumentation [inferred]
+- design [inferred]
+- documentation [inferred]
+- regulatory [inferred]
+- organizational [inferred]
+- economic [inferred]
+- geographical [inferred]
+
+METRICS COMPATIBILITY:
+- ICI: 8
+- IES: attribute-level signals available
+
+DECLARATION:
+This report is epistemic, non-executive, and audit-oriented.
+
+TIMESTAMP:
+2026-02-07T23:31:00.299Z
+
+=====================================================
+STRUCTURED HUMAN SYNTHESIS (EXPERT-READABLE)
+=====================================================
+
+1. Conceptual Framework and Precise Definitions
+
+The feasibility study for pirarucu (arapaima) farming in the Endhó Dam in Hidalgo is situated within an interdisciplinary conceptual framework that integrates aquaculture science, ecological assessment, economic viability analysis, regulatory compliance, and site-specific environmental characterization. Pirarucu (Arapaima gigas) is defined as a large, air-breathing freshwater fish native to the Amazon basin, notable for its rapid growth, high market value, and specific environmental requirements. Feasibility, within this context, is defined as the systematic evaluation of technical, ecological, economic, and regulatory conditions necessary for the successful establishment and sustainable operation of pirarucu aquaculture in a geographically and institutionally delimited site, namely the Endhó Dam in Hidalgo, Mexico. The study scope is explicitly delimited to the intersection of biological suitability, environmental compatibility, infrastructural capacity, regulatory frameworks, and economic sustainability, without extending to prescriptive recommendations or implementation strategies.
+
+2. Instrumental and Methodological Landscape
+
+The instrumental and methodological landscape mapped for this feasibility study encompasses a heterogeneous array of Universal Cognitive Instruments (UCIs) and Computational Methodological Instruments (CMIs), each fulfilling distinct epistemic roles. Computational instruments are represented by simulation models for hydrological and ecological dynamics, statistical packages for data analysis, and Geographic Information Systems (GIS) for spatial mapping of the Endhó Dam and its catchment. Instrumentation includes water quality sensors, limnological sampling kits, and laboratory assays for key parameters such as dissolved oxygen, temperature, pH, and nutrient concentrations. Design instruments are reflected in the use of experimental aquaculture system prototypes and scenario planning frameworks for evaluating alternative farming configurations. Documentation instruments include standardized reporting templates, data management protocols, and regulatory compliance checklists. Regulatory instruments are mapped as the legal and procedural frameworks established by Mexican federal and state agencies (e.g., CONAPESCA, SEMARNAT), which govern species introduction, environmental impact assessment, and aquaculture licensing. Organizational instruments are visible in the mapping of institutional actors such as research institutes, local cooperatives, and dam management authorities, which structure the flow of information, oversight, and operational coordination. Economic instruments are present in the deployment of cost-benefit analysis models, market survey datasets, and financial risk assessment tools. Geographical instruments include topographic maps, remote sensing platforms, and spatial datasets detailing the Endhó Dam’s hydrological regime, land use, and connectivity to regional water systems. The landscape is further characterized by the coexistence of multiple methodological paradigms, including field-based ecological surveys, laboratory experimentation, computational modeling, and participatory stakeholder mapping, with no singular methodological dominance or harmonization.
+
+3. Epistemic Status
+
+The epistemic status of knowledge relevant to pirarucu farming feasibility in the Endhó Dam is marked by established knowledge in the domains of pirarucu biology, general aquaculture system requirements, and standard water quality assessment protocols. There is a well-documented body of literature on pirarucu growth rates, physiological tolerances, and best practices for pond and cage culture, primarily derived from studies in native Amazonian and introduced South American contexts. However, significant contested areas and uncertainty zones are present regarding the ecological compatibility of pirarucu with the specific limnological and climatic conditions of the Endhó Dam, as well as the potential ecological impacts of species introduction in a non-native watershed. Open questions persist concerning the long-term viability of pirarucu farming under the fluctuating hydrological and water quality regimes characteristic of the Endhó Dam, as well as the sufficiency and adaptability of existing regulatory frameworks to accommodate novel aquaculture species. There is documented heterogeneity in economic projections, reflecting variable market access, input costs, and infrastructure readiness across comparable case studies. Institutional and regulatory dependencies introduce further uncertainty, as the alignment of local governance structures, research capabilities, and stakeholder interests remains incompletely mapped. Overall, the knowledge landscape is characterized by a patchwork of established protocols, context-dependent uncertainties, and open methodological and regulatory questions specific to the Endhó Dam setting.

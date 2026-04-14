@@ -1,0 +1,103 @@
+{
+  "id": "64da501e-984a-4c49-93c6-749672b3dba6",
+  "human_report": {
+    "filename": "cua_human_64da501e-984a-4c49-93c6-749672b3dba6.txt",
+    "content": "────────────────────────────────────────\nINTEGRATED EPISTEMIC MAP: SHEEP FARM CREATION\n────────────────────────────────────────\n\nI. STRUCTURED SYNTHESIS\n\nA. Conceptual Framing (G-AI)  \nThe creation of a sheep farm is conceptualized as the establishment and management of a system for raising sheep, with objectives that may include wool, meat, milk, breeding, or agro-ecological functions. Core variables and relationships involve animal health, land management, resource inputs, economic viability, regulatory compliance, and environmental impacts. Provisional hypotheses include:  \n- The suitability of a given location for sheep farming depends on climate, land quality, and infrastructure.  \n- Economic outcomes are shaped by breed selection, management practices, and market conditions.  \n- Animal welfare and biosecurity are critical for long-term sustainability.\n\nB. Epistemic Anchoring (R-AI)  \nThe inquiry is anchored in established bodies of agricultural science, animal husbandry, veterinary medicine, and rural economics.  \nRelevant knowledge domains include:  \n- Academic literature on livestock management and pasture systems.  \n- National and regional regulatory frameworks governing animal welfare, land use, and food safety.  \n- Technical standards and best practices from agricultural extension services.  \n- Historical and contemporary case studies of sheep farming in diverse contexts.  \nInstrumental precedents and standards are declared but not validated or executed.\n\nC. Instrumental and Methodological Mapping (CP-AI, Sim-AI, X-AI)  \nIdentified Universal Cognitive Instruments (UCIs) include:  \n- Farm planning methodologies (e.g., rotational grazing design, stocking rate calculation).  \n- Economic modeling frameworks for farm budgeting and risk assessment.  \n- Animal health management protocols and record-keeping systems.  \n- Regulatory compliance checklists and permitting guides.  \n- Environmental impact assessment tools.  \n- Technical documentation on infrastructure (fencing, water systems, shelter).  \nComputational Methodological Instruments (CMIs) are mapped as:  \n- Farm management software for resource tracking and planning.  \n- Simulation models for pasture growth and carrying capacity estimation.  \n- Economic analysis tools for scenario planning.  \nNo execution or selection of these instruments is performed; their roles and limits are articulated only as epistemic resources.\n\nD. Interpretive Integration (X-AI)  \nThe epistemic landscape is synthesized as a heterogeneous configuration:  \n- Conceptual framings, prior knowledge, and mapped instruments are integrated into a non-reductive explanatory structure.  \n- Dependencies are visible: e.g., breed selection is contingent on climate and market; regulatory compliance constrains operational choices; economic modeling is dependent on both biological and market variables.  \n- Tensions are explicit: optimizing for economic return may conflict with ecological sustainability or animal welfare; regulatory requirements may introduce operational complexity.  \n- The map preserves the distinction between what is conceptually possible, what is instrumentally available, and what is institutionally required.\n\n────────────────────────────────────────\nII. UNCERTAINTY MAP\n\n- **Environmental Uncertainty:** Local climate variability, disease risk, and unforeseen ecological impacts remain open and context-dependent.\n- **Economic Uncertainty:** Market prices, input costs, and access to capital are subject to fluctuation and external shocks.\n- **Regulatory Uncertainty:** Jurisdictional differences in permitting, welfare standards, and land use restrictions may introduce ambiguity.\n- **Instrumental Uncertainty:** The suitability and effectiveness of specific methodologies, models, or management tools are not universally established and must be contextually evaluated.\n- **Knowledge Gaps:** Empirical validation of best practices may be incomplete or contested across regions and production systems.\n\n────────────────────────────────────────\nIII. DECISION SCAFFOLDING\n\nThis epistemic map provides a scaffold for subsequent human judgment and decision-making by:\n- Making explicit the dependencies between conceptual framing, prior knowledge, and instrumental options.\n- Preserving traceability to the sources and types of knowledge invoked (e.g., scientific literature, regulatory documents, technical standards).\n- Highlighting points of uncertainty and potential conflict, enabling reflective assessment rather than prescriptive action.\n- Supporting the transparent selection, adaptation, or rejection of specific instruments or approaches in light of local conditions and human priorities.\n\n────────────────────────────────────────\nVALIDATION\n\n- No new UCIs, CMIs, or instrumental expansions have been introduced.\n- All elements are integrated from prior epistemic artifacts.\n- Synthesis is non-prescriptive, provisional, and preserves epistemic heterogeneity and uncertainty.\n\n────────────────────────────────────────\nEND OF INTEGRATED EPISTEMIC MAP\n────────────────────────────────────────\n\nCARTOGRAPHIC INTERPRETIVE EXTENSION\n----------------------------------\nThe synthesis above should be read as a cartographic representation of an\nepistemic landscape rather than as a solution space or action plan.\n\nThis cartography delineates:\n• The conceptual topology of the inquiry, including its objects, scopes,\n  and descriptive boundaries.\n• The instrumental field in which relevant Universal Cognitive Instruments\n  (computational, experimental, institutional, regulatory, economic, and\n  geographical) may be situated, without invoking or prioritizing them.\n• Constraint zones where documented limitations, boundary conditions,\n  or institutional mandates shape interpretation.\n• Epistemic status surfaces distinguishing between stabilized knowledge,\n  contested domains, uncertainty zones, and open questions.\n• Dependency relations indicating how knowledge claims, instruments,\n  and institutional contexts condition one another.\n• Jurisdictional and socio-technical boundaries within which interpretation\n  remains context-dependent.\n\nNo layer of this cartography implies feasibility, optimality, or prescription.\nTensions, gaps, and under-mapped areas are preserved as visible features\nof the epistemic terrain. Where the map appears incomplete, this reflects\nthe limits of documented knowledge or contextual variability rather than\nan omission to be resolved by execution.\n\nThis representation is intentionally non-closed. It supports reflective\nhuman judgment by making explicit what is known, what is constrained,\nwhat is instrumentally available, and what remains uncertain or unresolved,\nwithout collapsing these distinctions into actionable directives.\n\nDECLARATION\n-----------\nThis synthesis constitutes a non-executive epistemic cartography.\nIt does not validate instruments, prescribe actions, assess feasibility,\nor resolve uncertainty. All interpretation, judgment, and subsequent\naction remain under explicit human authority."
+  },
+  "technical_report": {
+    "filename": "cua_technical_64da501e-984a-4c49-93c6-749672b3dba6.txt",
+    "content": "CUA TECHNICAL REPORT\n====================\n\nSYNTHESIS ID:\n64da501e-984a-4c49-93c6-749672b3dba6\n\nINTENT:\n1. Give me information about how to create a sheep farm.\n\nEXECUTION MODE:\nNON_EXECUTIVE\n\nWORKFLOW:\n- Workflow ID: workflow_06987769-97af-488d-b315-15aefba1fa7b\n- Total stages: 4\n\nSTAGE TRACE:\n- STAGE_1_EXPLORATION_FRAMING: 5660 chars\n- STAGE_3_INSTRUMENTAL_MAPPING: 14928 chars\n- STAGE_4_INTERPRETATION_SYNTHESIS: 5092 chars\n\nUCI MAP (DECLARED + INFERRED):\n- computational [inferred]\n- instrumentation [inferred]\n- design [inferred]\n- documentation [inferred]\n- organizational [inferred]\n- economic [inferred]\n- geographical [inferred]\n\nMETRICS COMPATIBILITY:\n- ICI: 7\n- IES: attribute-level signals available\n\nDECLARATION:\nThis report is epistemic, non-executive, and audit-oriented.\n\nTIMESTAMP:\n2026-02-07T22:49:26.963Z"
+  },
+  "uci_map": [
+    {
+      "uci_id": "UCI_1",
+      "class": "computational",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_2",
+      "class": "instrumentation",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_3",
+      "class": "design",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_4",
+      "class": "documentation",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_5",
+      "class": "organizational",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_6",
+      "class": "economic",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_7",
+      "class": "geographical",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    }
+  ],
+  "trace": {
+    "intent_id": "cec183d9-b078-4609-b4e2-5e873b51b0ba",
+    "workflow_id": "workflow_06987769-97af-488d-b315-15aefba1fa7b",
+    "synthesis_version": "FINAL-CARTOGRAPHIC-XAI",
+    "generated_at": "2026-02-07T22:49:26.963Z"
+  }
+}

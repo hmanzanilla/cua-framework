@@ -1,0 +1,60 @@
+=====================================================
+STRUCTURED TECHNICAL SYNTHESIS (CUA — AUDITABLE)
+=====================================================
+
+CUA TECHNICAL REPORT
+====================
+
+SYNTHESIS ID:
+4b3f2a14-5f07-443f-9551-08c85fe6e1b6
+
+INTENT:
+20. What are the main health problems in Mexico.
+
+EXECUTION MODE:
+NON_EXECUTIVE
+
+WORKFLOW:
+- Workflow ID: workflow_0e8b86bb-8856-4ce1-a240-48e894de0158
+- Total stages: 4
+
+STAGE TRACE:
+- STAGE_1_EXPLORATION_FRAMING: 5125 chars
+- STAGE_3_INSTRUMENTAL_MAPPING: 14622 chars
+- STAGE_4_INTERPRETATION_SYNTHESIS: 4884 chars
+
+UCI MAP (DECLARED + INFERRED):
+- computational [inferred]
+- instrumentation [inferred]
+- design [inferred]
+- documentation [inferred]
+- regulatory [inferred]
+- organizational [inferred]
+- economic [inferred]
+- geographical [inferred]
+
+METRICS COMPATIBILITY:
+- ICI: 8
+- IES: attribute-level signals available
+
+DECLARATION:
+This report is epistemic, non-executive, and audit-oriented.
+
+TIMESTAMP:
+2026-02-08T01:13:25.567Z
+
+=====================================================
+STRUCTURED HUMAN SYNTHESIS (EXPERT-READABLE)
+=====================================================
+
+1. Conceptual Framework and Precise Definitions
+
+The structured synthesis situates the identification of main health problems in Mexico within a multi-dimensional conceptual framework that integrates epidemiological, social, economic, and regulatory perspectives. Health problems are defined as conditions or phenomena with significant adverse effects on population health status, morbidity, mortality, or quality of life, as documented within national and international health surveillance systems, epidemiological studies, and institutional reporting. The scope of "main" health problems is shaped by prevalence, incidence, disease burden, and systemic impact, as operationalized through metrics such as Disability-Adjusted Life Years (DALYs), mortality rates, and health service utilization. The framework recognizes both non-communicable diseases (e.g., diabetes, cardiovascular diseases, obesity), communicable diseases (e.g., respiratory infections, vector-borne diseases), and health system challenges (e.g., access disparities, infrastructure limitations) as integral to the landscape of health problems in Mexico. Definitions are contingent upon data availability, classification standards (such as ICD-10), and institutional reporting practices, with explicit acknowledgment of variability across regions, populations, and temporal intervals.
+
+2. Instrumental and Methodological Landscape
+
+The epistemic synthesis maps a landscape characterized by the deployment of Universal Cognitive Instruments (UCIs) and Computational Methodological Instruments (CMIs) in the identification and analysis of health problems in Mexico. UCIs include epidemiological surveillance systems (e.g., Sistema Nacional de Vigilancia Epidemiológica), large-scale health surveys (e.g., Encuesta Nacional de Salud y Nutrición), administrative health records, and disease registries maintained by institutional actors such as the Secretaría de Salud, Instituto Mexicano del Seguro Social (IMSS), and Instituto Nacional de Estadística y Geografía (INEGI). CMIs are represented by computational epidemiology platforms, statistical modeling tools, electronic health record systems, and geospatial mapping technologies, which enable the aggregation, analysis, and visualization of health data. International datasets curated by the World Health Organization (WHO) and the Pan American Health Organization (PAHO) provide comparative and supplementary data. Regulatory frameworks, such as those set by the Comisión Federal para la Protección contra Riesgos Sanitarios (COFEPRIS), define reporting standards and data governance parameters. The methodological landscape is further shaped by the use of cross-sectional and longitudinal study designs, population-based sampling, and burden-of-disease modeling, with explicit recognition of the heterogeneity in data quality, regional coverage, and institutional capacity.
+
+3. Epistemic Status
+
+The epistemic status of knowledge regarding the main health problems in Mexico is characterized by a combination of established knowledge, contested areas, uncertainty zones, and open questions. There is established consensus, supported by convergent national and international datasets, on the high burden of non-communicable diseases such as diabetes, hypertension, and obesity, as well as the persistent significance of communicable diseases in specific regions and populations. Areas of contestation include the attribution of causality for observed health trends, the relative weighting of environmental, social, and economic determinants, and the adequacy of existing surveillance systems to capture emerging health threats. Uncertainty zones are present in the domains of underreported conditions, regional disparities in health outcomes, and the impact of informal health care provision. Open questions persist regarding the longitudinal trajectories of chronic diseases, the effects of ongoing demographic transitions, and the influence of policy changes on population health. The synthesis preserves documented tensions related to data completeness, methodological heterogeneity, and the influence of institutional, regulatory, and economic constraints on the production and interpretation of health data.

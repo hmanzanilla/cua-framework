@@ -1,0 +1,127 @@
+{
+  "id": "d197e464-98c5-4d77-bcc8-dab53f00c153",
+  "human_report": {
+    "filename": "cua_human_d197e464-98c5-4d77-bcc8-dab53f00c153.txt",
+    "content": "────────────────────────────────────────\nINTEGRATED EPISTEMIC MAP  \n(Chinicuil Farming Feasibility in Yucatán)\n────────────────────────────────────────\n\nI. STRUCTURED SYNTHESIS\n\nA. Conceptual Framing (G-AI)  \n- **Core Question:** How difficult would it be to create chinicuil (agave worm) farming operations in Yucatán?  \n- **Framing Dimensions:**  \n  • Biological requirements of chinicuil (species, lifecycle, host plant specificity)  \n  • Agroecological compatibility with Yucatán’s environment  \n  • Socio-economic and cultural factors (market demand, local expertise, regulatory context)  \n  • Operational models (wild harvesting vs. controlled farming)  \n- **Provisional Hypotheses:**  \n  • Feasibility is likely determined by ecological fit, agave species availability, and capacity for controlled breeding.  \n  • Institutional, regulatory, and economic structures may present additional constraints or enablers.\n\nB. Epistemic Anchoring (R-AI)  \n- **Relevant Knowledge Domains:**  \n  • Entomology (insect farming, lifecycle management)  \n  • Agave biology and cultivation (species present in Yucatán, ecological requirements)  \n  • Traditional practices in chinicuil production (predominantly from central Mexico)  \n  • Agricultural and environmental regulations in Yucatán  \n  • Existing literature on insect farming in tropical/subtropical regions  \n- **Anchoring Tensions:**  \n  • Limited transferability of central Mexican chinicuil practices to Yucatán due to ecological and cultural differences  \n  • Potential gaps in region-specific empirical studies  \n  • Possible regulatory ambiguity regarding insect farming for human consumption\n\nC. Instrumental and Methodological Mapping (CP-AI, Sim-AI, X-AI)  \n- **Identified Universal Cognitive Instruments (UCIs):**  \n  • Experimental protocols for insect rearing and agave cultivation  \n  • Environmental suitability assessment frameworks (e.g., agroecological zoning, climate matching)  \n  • Socio-economic feasibility analysis tools (market studies, cost modeling)  \n  • Regulatory compliance checklists (local agricultural and food safety standards)  \n  • Knowledge transfer methodologies (adaptation of practices from other regions)  \n- **Computational Methodological Instruments (CMIs):**  \n  • Environmental simulation models (for habitat suitability)  \n  • Economic modeling tools (for cost/benefit analysis)  \n  • Data collection protocols (for pilot studies, monitoring)  \n- **Instrumental Constraints:**  \n  • Most UCIs and CMIs require region-specific data and expert adaptation  \n  • No single instrument provides a definitive answer; synthesis is required across ecological, economic, and regulatory domains\n\nD. Interpretive Integration (X-AI)  \n- **Synthesis Structure:**  \n  1. **Biological-Ecological Layer:**  \n     - Success depends on matching chinicuil lifecycle requirements with Yucatán’s agave species and climate  \n     - Uncertainty: Insufficient empirical data on chinicuil-agave compatibility in Yucatán  \n  2. **Methodological-Instrumental Layer:**  \n     - Multiple assessment tools exist but require adaptation and local validation  \n     - Uncertainty: Transferability of protocols from other regions is not guaranteed  \n  3. **Socio-Economic-Regulatory Layer:**  \n     - Market demand, cultural acceptance, and regulatory clarity are necessary for operational viability  \n     - Uncertainty: Local market and regulatory landscapes may be under-characterized  \n  4. **Integration Layer:**  \n     - Feasibility is a function of ecological fit, methodological adaptability, and socio-institutional alignment  \n     - Uncertainty: Each layer introduces distinct and interacting unknowns; no single domain is determinative\n\n────────────────────────────────────────\nII. UNCERTAINTY MAP\n\n- **Ecological Uncertainty:**  \n  • Lack of direct evidence on chinicuil farming in Yucatán’s agave species  \n  • Potential need for pilot studies to determine biological compatibility\n\n- **Instrumental/Methodological Uncertainty:**  \n  • Applicability of existing farming protocols and simulation models to Yucatán context  \n  • Data availability and quality for environmental and economic modeling\n\n- **Socio-Economic and Regulatory Uncertainty:**  \n  • Market size and consumer acceptance in Yucatán  \n  • Clarity and stability of regulatory frameworks for insect farming  \n  • Institutional support and knowledge transfer mechanisms\n\n- **Integration Uncertainty:**  \n  • Interdependencies between ecological, economic, and regulatory factors  \n  • Potential for emergent challenges not captured in existing frameworks\n\n────────────────────────────────────────\nIII. DECISION SCAFFOLDING  \n(non-prescriptive, for human judgment)\n\n- **Traceable Dependencies:**  \n  • Each feasibility dimension (biological, methodological, socio-economic, regulatory) is necessary but not sufficient; success requires their coordinated alignment  \n  • Instrumental resources are available but require adaptation, local data, and expert oversight\n\n- **Tensions and Conflicts:**  \n  • Ecological fit may be in tension with economic or regulatory feasibility  \n  • Methodological transfer from other regions is uncertain and may require significant modification\n\n- **Reflective Prompts:**  \n  • What region-specific empirical studies are needed to reduce ecological uncertainty?  \n  • How can existing protocols be adapted to Yucatán’s context?  \n  • What institutional or regulatory clarifications are required before proceeding?  \n  • How can market and cultural factors be robustly assessed and integrated?\n\n────────────────────────────────────────\nEND OF INTEGRATED EPISTEMIC MAP  \n(No prescriptive conclusions; all outputs are provisional, non-executive, and epistemically transparent.)\n\nCARTOGRAPHIC INTERPRETIVE EXTENSION\n----------------------------------\nThe synthesis above should be read as a cartographic representation of an\nepistemic landscape rather than as a solution space or action plan.\n\nThis cartography delineates:\n• The conceptual topology of the inquiry, including its objects, scopes,\n  and descriptive boundaries.\n• The instrumental field in which relevant Universal Cognitive Instruments\n  (computational, experimental, institutional, regulatory, economic, and\n  geographical) may be situated, without invoking or prioritizing them.\n• Constraint zones where documented limitations, boundary conditions,\n  or institutional mandates shape interpretation.\n• Epistemic status surfaces distinguishing between stabilized knowledge,\n  contested domains, uncertainty zones, and open questions.\n• Dependency relations indicating how knowledge claims, instruments,\n  and institutional contexts condition one another.\n• Jurisdictional and socio-technical boundaries within which interpretation\n  remains context-dependent.\n\nNo layer of this cartography implies feasibility, optimality, or prescription.\nTensions, gaps, and under-mapped areas are preserved as visible features\nof the epistemic terrain. Where the map appears incomplete, this reflects\nthe limits of documented knowledge or contextual variability rather than\nan omission to be resolved by execution.\n\nThis representation is intentionally non-closed. It supports reflective\nhuman judgment by making explicit what is known, what is constrained,\nwhat is instrumentally available, and what remains uncertain or unresolved,\nwithout collapsing these distinctions into actionable directives.\n\nDECLARATION\n-----------\nThis synthesis constitutes a non-executive epistemic cartography.\nIt does not validate instruments, prescribe actions, assess feasibility,\nor resolve uncertainty. All interpretation, judgment, and subsequent\naction remain under explicit human authority."
+  },
+  "technical_report": {
+    "filename": "cua_technical_d197e464-98c5-4d77-bcc8-dab53f00c153.txt",
+    "content": "CUA TECHNICAL REPORT\n====================\n\nSYNTHESIS ID:\nd197e464-98c5-4d77-bcc8-dab53f00c153\n\nINTENT:\n15. How difficult would it be to create chinicuil (agave worm) farming operations in the state of Yucatán.\n\nEXECUTION MODE:\nNON_EXECUTIVE\n\nWORKFLOW:\n- Workflow ID: workflow_67bcaae9-014b-4198-93a7-c7d8707117ff\n- Total stages: 4\n\nSTAGE TRACE:\n- STAGE_1_EXPLORATION_FRAMING: 6456 chars\n- STAGE_3_INSTRUMENTAL_MAPPING: 14408 chars\n- STAGE_4_INTERPRETATION_SYNTHESIS: 5744 chars\n\nUCI MAP (DECLARED + INFERRED):\n- computational [inferred]\n- experimental [inferred]\n- instrumentation [inferred]\n- design [inferred]\n- documentation [inferred]\n- regulatory [inferred]\n- organizational [inferred]\n- economic [inferred]\n- geographical [inferred]\n\nMETRICS COMPATIBILITY:\n- ICI: 9\n- IES: attribute-level signals available\n\nDECLARATION:\nThis report is epistemic, non-executive, and audit-oriented.\n\nTIMESTAMP:\n2026-02-07T23:34:03.895Z"
+  },
+  "uci_map": [
+    {
+      "uci_id": "UCI_1",
+      "class": "computational",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_2",
+      "class": "experimental",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_3",
+      "class": "instrumentation",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_4",
+      "class": "design",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_5",
+      "class": "documentation",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_6",
+      "class": "regulatory",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_7",
+      "class": "organizational",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_8",
+      "class": "economic",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    },
+    {
+      "uci_id": "UCI_9",
+      "class": "geographical",
+      "attributes": {
+        "identification": true,
+        "purpose": true,
+        "constraints": false,
+        "limitations": true,
+        "context": true
+      },
+      "origin": "inferred"
+    }
+  ],
+  "trace": {
+    "intent_id": "61f128a1-0ede-46ea-b120-7f6e3c8d7368",
+    "workflow_id": "workflow_67bcaae9-014b-4198-93a7-c7d8707117ff",
+    "synthesis_version": "FINAL-CARTOGRAPHIC-XAI",
+    "generated_at": "2026-02-07T23:34:03.895Z"
+  }
+}

@@ -1,0 +1,44 @@
+LLM TECHNICAL REPORT
+====================
+
+EXECUTION ID:
+dda4519f-0256-4b6c-a73b-67cece7f13a7
+
+INTENT (EPIS. ANCHOR):
+20. What are the main health problems in Mexico.
+
+EXECUTION MODE:
+IMPLICIT_COGNITION (LLM BASELINE)
+
+COGNITIVE STRUCTURE:
+- Fixed reflective loop (5 steps)
+- All cognitive functions collapsed into LLM inference
+
+STAGE TRACE:
+- LLM_STEP_1_INITIAL: 1430 chars
+- LLM_STEP_2_DEEPENING: 4158 chars
+- LLM_STEP_3_METHODS_EVIDENCE: 3456 chars
+- LLM_STEP_4_LIMITS_CRITIQUE: 3850 chars
+- LLM_STEP_5_SYNTHESIS: 4676 chars
+
+TOKEN ACCOUNTING:
+- total_input_tokens: 5226
+- total_output_tokens: 2777
+- total_tokens: 8003
+
+FINAL OUTPUT STATS:
+- words: 609
+- chars: 4676
+
+METRIC COMPATIBILITY:
+- LWC_eff: fixed (5 model calls)
+- DIU_f: computed from step 5 output / total_tokens
+- TDS: computed against intent anchor across 5 steps
+- ETR: fixed at 1.0 (no epistemic / narrative separation)
+
+DECLARATION:
+This artifact exists for auditability and experimental comparison
+with explicit-cognition systems (e.g., CUA).
+
+TIMESTAMP:
+2026-02-08T01:11:48.476Z

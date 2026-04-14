@@ -1,0 +1,44 @@
+LLM TECHNICAL REPORT
+====================
+
+EXECUTION ID:
+3d68ffd8-0cd3-478c-b0c5-694f5505ce41
+
+INTENT (EPIS. ANCHOR):
+7. What do I need to know to establish a pine nut (piñón) cultivation in Mexico, tell me everything I need to know.
+
+EXECUTION MODE:
+IMPLICIT_COGNITION (LLM BASELINE)
+
+COGNITIVE STRUCTURE:
+- Fixed reflective loop (5 steps)
+- All cognitive functions collapsed into LLM inference
+
+STAGE TRACE:
+- LLM_STEP_1_INITIAL: 2363 chars
+- LLM_STEP_2_DEEPENING: 5361 chars
+- LLM_STEP_3_METHODS_EVIDENCE: 4276 chars
+- LLM_STEP_4_LIMITS_CRITIQUE: 5020 chars
+- LLM_STEP_5_SYNTHESIS: 7218 chars
+
+TOKEN ACCOUNTING:
+- total_input_tokens: 7203
+- total_output_tokens: 3983
+- total_tokens: 11186
+
+FINAL OUTPUT STATS:
+- words: 961
+- chars: 7218
+
+METRIC COMPATIBILITY:
+- LWC_eff: fixed (5 model calls)
+- DIU_f: computed from step 5 output / total_tokens
+- TDS: computed against intent anchor across 5 steps
+- ETR: fixed at 1.0 (no epistemic / narrative separation)
+
+DECLARATION:
+This artifact exists for auditability and experimental comparison
+with explicit-cognition systems (e.g., CUA).
+
+TIMESTAMP:
+2026-02-07T23:08:15.019Z

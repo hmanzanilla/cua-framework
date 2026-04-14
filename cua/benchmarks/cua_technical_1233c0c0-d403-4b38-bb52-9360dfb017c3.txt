@@ -1,0 +1,61 @@
+=====================================================
+STRUCTURED TECHNICAL SYNTHESIS (CUA — AUDITABLE)
+=====================================================
+
+CUA TECHNICAL REPORT
+====================
+
+SYNTHESIS ID:
+9002b210-9b44-4959-89c1-da4fdfeb41f1
+
+INTENT:
+18. In which parts of Mexico is it possible to grow ebony
+
+EXECUTION MODE:
+NON_EXECUTIVE
+
+WORKFLOW:
+- Workflow ID: workflow_bee57546-dff2-48f5-ab9e-ec47e5bc5c7e
+- Total stages: 4
+
+STAGE TRACE:
+- STAGE_1_EXPLORATION_FRAMING: 5741 chars
+- STAGE_3_INSTRUMENTAL_MAPPING: 12135 chars
+- STAGE_4_INTERPRETATION_SYNTHESIS: 4275 chars
+
+UCI MAP (DECLARED + INFERRED):
+- computational [inferred]
+- experimental [inferred]
+- instrumentation [inferred]
+- design [inferred]
+- documentation [inferred]
+- regulatory [inferred]
+- organizational [inferred]
+- economic [inferred]
+- geographical [inferred]
+
+METRICS COMPATIBILITY:
+- ICI: 9
+- IES: attribute-level signals available
+
+DECLARATION:
+This report is epistemic, non-executive, and audit-oriented.
+
+TIMESTAMP:
+2026-02-07T23:42:23.118Z
+
+=====================================================
+STRUCTURED HUMAN SYNTHESIS (EXPERT-READABLE)
+=====================================================
+
+1. Conceptual Framework and Precise Definitions
+
+The central concept under investigation is the potential for cultivation of ebony (Diospyros spp.) within the territorial boundaries of Mexico. The term "possible to grow" is defined within the synthesis as the existence of environmental, ecological, regulatory, and infrastructural conditions that do not preclude the establishment, survival, and productive cultivation of ebony species. The scope of "parts of Mexico" is geographically delimited by administrative regions, eco-regions, and agroecological zones as referenced in national and subnational cartographic and regulatory frameworks. Ebony is treated as a genus with recognized species-level heterogeneity in ecological requirements, with particular attention to climatic, edaphic, and biotic dependencies as documented in existing literature and institutional datasets. The conceptual framework incorporates the interplay between biophysical suitability, regulatory permissions, and infrastructural presence as co-determinants of cultivation possibility.
+
+2. Instrumental and Methodological Landscape
+
+The epistemic synthesis identifies a multi-instrumental and multi-methodological landscape. Universal Cognitive Instruments (UCIs) implicated include computational modeling (e.g., species distribution models, GIS-based suitability mapping), experimental field trials (e.g., provenance and acclimatization studies), direct instrumentation (e.g., remote sensing platforms, soil and climate monitoring stations), design instruments (e.g., agroforestry system planning, landscape suitability assessments), documentation instruments (e.g., floristic inventories, herbarium records, institutional databases such as CONABIO and INEGI), regulatory instruments (e.g., land use zoning, forestry permits, SEMARNAT guidelines), organizational instruments (e.g., research consortia, agricultural extension networks), economic instruments (e.g., cost-benefit analyses, market access studies), and geographical instruments (e.g., eco-regional mapping frameworks, digital elevation models). Computational Methodological Instruments (CMIs) are represented by spatial analysis software (e.g., ArcGIS, QGIS), ecological niche modeling packages (e.g., MaxEnt), and statistical modeling environments (e.g., R, Python-based toolkits). These instruments are deployed within institutional landscapes that include research institutes, governmental agencies, and regulatory bodies, functioning as sites of data production, governance, and methodological standardization. The instrumental landscape is characterized by heterogeneity in data resolution, methodological approaches, and institutional mandates, with dependencies on the availability and quality of environmental, regulatory, and infrastructural datasets.
+
+3. Epistemic Status
+
+Established knowledge encompasses the identification of eco-regions and climatic zones within Mexico that have been documented as potentially suitable for ebony cultivation, based on bioclimatic envelope analyses, field trials, and institutional reports. There is consensus on the necessity of specific environmental parameters—such as temperature ranges, precipitation patterns, and soil characteristics—for successful ebony growth, with these parameters mapped in varying detail across national and regional datasets. Contested areas include the precise delineation of suitability boundaries, the transferability of ecological requirements across ebony species, and the extrapolation of experimental results from limited field sites to broader regions. Uncertainty zones are present regarding the long-term adaptability of ebony under projected climate change scenarios, the interaction of biotic factors (e.g., pests, diseases, symbiotic relationships), and the operationalization of regulatory and infrastructural constraints at subnational scales. Open questions persist about the scalability of cultivation, the integration of ebony into existing agroforestry systems, and the socio-economic viability of new cultivation zones. The epistemic landscape is further shaped by documented heterogeneities in data coverage, methodological standards, and institutional coordination.
